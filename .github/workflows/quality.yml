@@ -5,9 +5,6 @@ on:
   push:
     branches: [main]
     paths:
-      - "v1/**"
-      - "v1.1/**"
-      - "v1.2/**"
       - "v1.3/**"
       - "v2/**"
       - ".github/workflows/quality.yml"
@@ -15,9 +12,6 @@ on:
   pull_request:
     branches: [main]
     paths:
-      - "v1/**"
-      - "v1.1/**"
-      - "v1.2/**"
       - "v1.3/**"
       - "v2/**"
       - ".github/workflows/quality.yml"
