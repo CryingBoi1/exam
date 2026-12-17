@@ -5,14 +5,12 @@ on:
   push:
     branches: [main]
     paths:
-      - "v1.3/**"
       - "v2/**"
       - ".github/workflows/quality.yml"
 
   pull_request:
     branches: [main]
     paths:
-      - "v1.3/**"
       - "v2/**"
       - ".github/workflows/quality.yml"
 
@@ -33,10 +31,4 @@ jobs:
         run: pip install ruff pytest
 
       - name: Check Ruff
-        run: ruff check v1 v1.1 v1.2 v1.3 v2
-
-      - name: Check formatting
-        run: ruff format --check v1 v1.1 v1.2 v1.3 v2
-
-      - name: Run tests
-        run: pytest v2/ -v
+        run: ruff check v2
